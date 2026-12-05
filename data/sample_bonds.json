@@ -1,0 +1,103 @@
+{
+  "settle": "2026-12-04",
+  "curve": [
+    ["0.5", "0.0600"],
+    ["1", "0.0625"],
+    ["3", "0.0660"],
+    ["5", "0.0680"],
+    ["10", "0.0705"],
+    ["30", "0.0725"]
+  ],
+  "bonds": [
+    {
+      "id": "GSEC-2034",
+      "face": "100",
+      "coupon_rate": "0.0710",
+      "issue_date": "2024-04-08",
+      "maturity_date": "2034-04-08",
+      "frequency": 2,
+      "day_count": "30/360",
+      "ytm": "0.0680"
+    },
+    {
+      "id": "CORP-QTR-28",
+      "face": "100",
+      "coupon_rate": "0.0925",
+      "issue_date": "2025-03-15",
+      "maturity_date": "2028-03-15",
+      "frequency": 4,
+      "day_count": "ACT/365F",
+      "clean_price": "99.25"
+    },
+    {
+      "id": "ZERO-2029",
+      "face": "100",
+      "coupon_rate": "0",
+      "issue_date": "2025-06-30",
+      "maturity_date": "2029-06-30",
+      "frequency": 2,
+      "day_count": "30/360",
+      "ytm": "0.0850"
+    },
+    {
+      "id": "EOM-FEB-30",
+      "face": "100",
+      "coupon_rate": "0.0650",
+      "issue_date": "2023-08-31",
+      "maturity_date": "2030-02-28",
+      "frequency": 2,
+      "day_count": "ACT/ACT ICMA",
+      "ytm": "0.0700"
+    },
+    {
+      "id": "LEAP-MONTHLY",
+      "face": "100",
+      "coupon_rate": "0.0800",
+      "issue_date": "2026-02-28",
+      "maturity_date": "2028-02-29",
+      "frequency": 12,
+      "day_count": "ACT/360",
+      "clean_price": "101.50"
+    },
+    {
+      "id": "STUB-2031",
+      "face": "100",
+      "coupon_rate": "0.0700",
+      "issue_date": "2026-10-20",
+      "maturity_date": "2031-07-15",
+      "frequency": 2,
+      "day_count": "30E/360",
+      "ytm": "0.0725"
+    },
+    {
+      "id": "NEG-YIELD-32",
+      "face": "100",
+      "coupon_rate": "0.0100",
+      "issue_date": "2022-01-10",
+      "maturity_date": "2032-01-10",
+      "frequency": 1,
+      "day_count": "ACT/ACT ISDA",
+      "ytm": "-0.0050"
+    },
+    {
+      "id": "LONG-2045",
+      "face": "100",
+      "coupon_rate": "0.0725",
+      "issue_date": "2020-11-30",
+      "maturity_date": "2045-11-30",
+      "frequency": 1,
+      "day_count": "30/360",
+      "ytm": "0.0735"
+    },
+    {
+      "id": "MATURED-BAD",
+      "face": "100",
+      "coupon_rate": "0.0700",
+      "issue_date": "2020-01-15",
+      "maturity_date": "2026-01-15",
+      "frequency": 2,
+      "day_count": "30/360",
+      "ytm": "0.0700"
+    }
+  ]
+}
